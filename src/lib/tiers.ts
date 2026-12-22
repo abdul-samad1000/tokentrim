@@ -55,7 +55,7 @@ const MIN_TIER: Record<
 > = {
   classification: { good_enough: 3, cheapest: 4 },
   summarisation: { good_enough: 3, cheapest: 4 },
-  chat: { good_enough: 3, cheapest: 4 },
+  chat: { good_enough: 2, cheapest: 3 },
   rag: { good_enough: 2, cheapest: 3 },
   code: { good_enough: 2, cheapest: 3 },
   agentic: { good_enough: 2, cheapest: 2 },

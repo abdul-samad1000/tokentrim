@@ -39,7 +39,7 @@ The band edges are my own choice. They sit in the gaps between clusters of score
 |---|---|---|
 | Classification / extraction | T3 | T4 |
 | Summarisation | T3 | T4 |
-| Chat | T3 | T4 |
+| Chat | T2 | T3 |
 | RAG / Q&A | T2 | T3 |
 | Code generation | T2 | T3 |
 | Agentic / multi-step | T2 | T2 |
@@ -57,3 +57,6 @@ Why these minimums: the index weights coding and agentic evaluations heavily, so
 - The index is a general composite, not a per-task benchmark. The task minimums above are my judgment on top of it.
 - Scores are at maximum reasoning effort, which can use many more tokens than the list price implies. The tool estimates cost from the token counts users enter, so heavy reasoning use may cost more than the report shows.
 - Scores change as Artificial Analysis re-bases the index. Placements are dated 2026-12-20 and should be re-checked before relying on them.
+
+## Revision log
+- 2026-12-22: Raised the chat minimum from T3 to T2 for "good enough" (and T4 to T3 for "cheapest"). A first run of the cost engine moved a customer-facing support bot to a Capable-tier model for a 99% saving, which an engineer managing an LLM budget would not believe. Customer-facing conversation needs the Strong tier.
